@@ -1,0 +1,5 @@
+{
+  "base_url": "https://suseokvisa.com",
+  "lastmod": "2026-12-14",
+  "note": "도메인을 구입해 연결한 뒤 base_url 을 실제 주소로 바꾸고 python3 build_pages.py 를 다시 실행하세요. sitemap.xml·robots.txt·지역 페이지의 canonical 주소가 함께 갱신됩니다."
+}

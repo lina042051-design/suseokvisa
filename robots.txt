@@ -1,0 +1,12 @@
+# 수석행정사 사무소 — robots.txt
+User-agent: *
+Allow: /
+Disallow: /posts.js
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://suseokvisa.com/sitemap.xml
