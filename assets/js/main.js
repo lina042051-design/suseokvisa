@@ -273,7 +273,8 @@
     readerTitle.textContent = p.title;
     readerCat.textContent = p.category;
     var metaHtml = '<span>' + fmtDate(p.date) + '</span><span>·</span><span>수석행정사 사무소</span>';
-    if (p.url) metaHtml += '<a class="reader-src" href="' + esc(p.url) + '" target="_blank" rel="noopener">네이버 블로그 원문 보기 <span aria-hidden="true">↗</span></a>';
+    var blogSrc = p.url || p.blog_url;
+    if (blogSrc) metaHtml += '<a class="reader-src" href="' + esc(blogSrc) + '" target="_blank" rel="noopener">네이버 블로그 원문 보기 <span aria-hidden="true">↗</span></a>';
     readerMeta.innerHTML = metaHtml;
     if (p.image) {
       readerImg.src = p.image;
