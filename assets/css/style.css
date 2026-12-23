@@ -397,7 +397,7 @@ section[id],.hero{scroll-margin-top:88px}
 .f-sns-plain{color:#64707f;font-size:12.5px}
 .f-info dl{display:grid;grid-template-columns:1fr;gap:6px}
 .f-info dl div{display:flex;gap:14px}
-.f-info dt{width:40px;flex:none;color:var(--gold-ink);font-size:12.5px;letter-spacing:.04em}
+.f-info dt{width:70px;flex:none;color:var(--gold-ink);font-size:12.5px;letter-spacing:.04em}
 .f-info dd{color:#4c5a6a;font-size:13px}
 .f-nav{display:flex;gap:16px;margin-top:20px;flex-wrap:wrap;font-size:13px}
 .f-nav a{color:var(--muted)}
